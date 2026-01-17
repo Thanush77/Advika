@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Advika JM - Machine Learning Engineer specializing in predictive analytics, computer vision, and data science. Building intelligent solutions for real-world problems.">
+    <meta name="keywords" content="Machine Learning, Data Science, AI, Python, TensorFlow, PyTorch, Portfolio">
+    <meta name="author" content="Advika JM">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Advika JM | Machine Learning Engineer">
+    <meta property="og:description" content="Building intelligent solutions through machine learning and data science">
+    <meta property="og:type" content="website">
+
+    <title>Advika JM | Machine Learning Engineer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>A</text></svg>">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particle Canvas Background -->
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#6366f1"/>
+                                <stop offset="100%" style="stop-color:#22d3ee"/>
+                            </linearGradient>
+                        </defs>
+                        <circle cx="20" cy="20" r="18" stroke="url(#logoGradient)" stroke-width="2" fill="none"/>
+                        <path d="M20 8L12 28H16L18 23H22L24 28H28L20 8ZM19 19L20 14L21 19H19Z" fill="url(#logoGradient)"/>
+                    </svg>
+                </div>
+                <div class="logo-text-wrapper">
+                    <span class="logo-text">Advika</span>
+                    <span class="logo-subtitle">ML Engineer</span>
+                </div>
+            </a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#about" class="nav-link"><span>About</span></a></li>
+                <li><a href="#experience" class="nav-link"><span>Experience</span></a></li>
+                <li><a href="#projects" class="nav-link"><span>Projects</span></a></li>
+                <li><a href="#skills" class="nav-link"><span>Skills</span></a></li>
+                <li><a href="#research" class="nav-link"><span>Research</span></a></li>
+                <li><a href="#education" class="nav-link"><span>Education</span></a></li>
+                <li>
+                    <a href="#contact" class="nav-link nav-cta">
+                        <span class="cta-pulse"></span>
+                        <span>Let's Connect</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                        </svg>
+                    </a>
+                </li>
+            </ul>
+            
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Open to Graduate Opportunities
+            </div>
+            <h1 class="hero-title">
+                <span class="greeting">Hello, I'm</span>
+                <span class="name">Advika JM</span>
+            </h1>
+            <div class="hero-subtitle">
+                <span class="static-text">I build</span>
+                <span class="dynamic-text" id="typed-text"></span>
+                <span class="cursor">|</span>
+            </div>
+            <p class="hero-description">
+                Machine Learning Engineer crafting intelligent solutions that transform complex data
+                into actionable insights. Passionate about leveraging AI for social good and advancing
+                the frontiers of data science through rigorous research.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">
+                    <span>View My Work</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                    </svg>
+                </a>
+                <a href="Advika_ML_Engineer.pdf" class="btn btn-secondary" download>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                    </svg>
+                    <span>Download Resume</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="1">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Year Experience</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="3">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Major Projects</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="92">0</span>
+                    <span class="stat-suffix">%</span>
+                    <span class="stat-label">Model Accuracy</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Introduction</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-up">
+                    <p class="about-lead">
+                        I'm a Machine Learning Engineer with a strong computer science foundation and hands-on
+                        experience developed within a fast-paced startup environment.
+                    </p>
+                    <p>
+                        My journey began as an ML Intern at Dori AI, where I developed a solid understanding of
+                        production workflows and automation pipelines. I've since progressed into core model
+                        development, data science, and analytical problem-solving, building, training, and
+                        evaluating machine learning models that drive real-world impact.
+                    </p>
+                    <p>
+                        My expertise spans the entire ML pipeline: from data cleaning and exploratory analysis
+                        to feature engineering and performance optimization. I'm proficient in Python and SQL,
+                        with a focus on extracting meaningful insights from complex datasets to develop reliable,
+                        data-driven solutions.
+                    </p>
+                    <p class="about-highlight">
+                        <strong>Currently seeking:</strong> Graduate programs in Machine Learning, Data Science,
+                        or Artificial Intelligence to deepen my theoretical foundations and contribute to
+                        cutting-edge research.
+                    </p>
+                </div>
+                <div class="about-details" data-aos="fade-up" data-aos-delay="100">
+                    <div class="detail-card">
+                        <div class="detail-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div class="detail-content">
+                            <span class="detail-label">Location</span>
+                            <span class="detail-value">Bengaluru, India</span>
+                        </div>
+                    </div>
+                    <div class="detail-card">
+                        <div class="detail-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                                <path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/>
+                            </svg>
+                        </div>
+                        <div class="detail-content">
+                            <span class="detail-label">Current Role</span>
+                            <span class="detail-value">ML Engineer @ Dori AI</span>
+                        </div>
+                    </div>
+                    <div class="detail-card">
+                        <div class="detail-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 10.5V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12c0 1.1.9 2 2 2h12.5"/>
+                                <path d="M22 22l-5-5m0 0v4m0-4h4"/>
+                            </svg>
+                        </div>
+                        <div class="detail-content">
+                            <span class="detail-label">Focus Areas</span>
+                            <span class="detail-value">Predictive Analytics, CV</span>
+                        </div>
+                    </div>
+                    <div class="detail-card">
+                        <div class="detail-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 19.5A2.5 2.5 0 016.5 17H20"/>
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/>
+                            </svg>
+                        </div>
+                        <div class="detail-content">
+                            <span class="detail-label">Education</span>
+                            <span class="detail-value">B.E. Computer Science</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Career Journey</span>
+                <h2 class="section-title">Professional Experience</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-line"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-company">
+                                <h3>Dori AI</h3>
+                                <span class="company-location">Bengaluru, India</span>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="timeline-role">Machine Learning Engineer</span>
+                                <span class="timeline-date">Feb 2024 - Present</span>
+                            </div>
+                        </div>
+                        <div class="timeline-body">
+                            <ul class="experience-list">
+                                <li>
+                                    <span class="exp-highlight">Started as ML Intern</span>, working on testing and
+                                    validating automation pipelines to develop understanding of end-to-end production
+                                    workflows and model deployment processes.
+                                </li>
+                                <li>
+                                    <span class="exp-highlight">Progressed to core development</span>, contributing to
+                                    model building, training, and tuning using Python, Pandas, NumPy, Scikit-learn,
+                                    TensorFlow, and PyTorch.
+                                </li>
+                                <li>
+                                    Performed <span class="exp-highlight">exploratory data analysis</span>, data cleaning,
+                                    and feature engineering, focusing on identifying patterns in complex datasets to
+                                    improve model performance.
+                                </li>
+                                <li>
+                                    Designed <span class="exp-highlight">systematic evaluation strategies</span> including
+                                    train/validation/test splits and cross-validation to assess generalization and
+                                    reduce overfitting.
+                                </li>
+                                <li>
+                                    Analyzed model outputs and performance metrics to <span class="exp-highlight">refine
+                                    decision thresholds</span> and support continuous improvement, translating findings
+                                    into clear insights for stakeholders.
+                                </li>
+                            </ul>
+                            <div class="experience-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">TensorFlow</span>
+                                <span class="tag">PyTorch</span>
+                                <span class="tag">Scikit-learn</span>
+                                <span class="tag">Git</span>
+                                <span class="tag">Production ML</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">
+                    A selection of projects demonstrating my expertise in machine learning,
+                    computer vision, and data analytics.
+                </p>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1: Human-Elephant Conflict -->
+                <article class="project-card featured" data-aos="fade-up">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div class="project-overlay">
+                            <span class="project-category">IoT + ML + Data Science</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Human-Elephant Conflict Prediction</h3>
+                        <p class="project-subtitle">Predictive Analytics & Early-Warning Application</p>
+                        <p class="project-description">
+                            Developed an end-to-end solution for predicting and preventing human-elephant
+                            conflicts using historical data analysis, real-time IoT sensor integration,
+                            and predictive machine learning models.
+                        </p>
+                        <ul class="project-highlights">
+                            <li>Analyzed historical conflict data to identify spatial and temporal patterns</li>
+                            <li>Built predictive ML models to forecast conflict probabilities</li>
+                            <li>Integrated real-time sensor data through Firebase</li>
+                            <li>Created interactive map visualizations using Google Maps API</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Firebase</span>
+                            <span>Google Maps API</span>
+                            <span>ML</span>
+                            <span>Geospatial Analysis</span>
+                        </div>
+                        <div class="project-impact">
+                            <div class="impact-item">
+                                <span class="impact-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                    </svg>
+                                </span>
+                                <span>Wildlife Conservation</span>
+                            </div>
+                            <div class="impact-item">
+                                <span class="impact-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <path d="M12 6v6l4 2"/>
+                                    </svg>
+                                </span>
+                                <span>Real-time Alerts</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Smart Surveillance -->
+                <article class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/>
+                                <circle cx="12" cy="13" r="4"/>
+                            </svg>
+                        </div>
+                        <div class="project-overlay">
+                            <span class="project-category">Computer Vision</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Smart Surveillance Analytics</h3>
+                        <p class="project-subtitle">Construction Site Safety Monitoring</p>
+                        <p class="project-description">
+                            Built a real-time analytics dashboard for construction site safety monitoring
+                            using computer vision to detect safety equipment compliance.
+                        </p>
+                        <ul class="project-highlights">
+                            <li>Achieved <strong>92% accuracy</strong> in safety equipment detection</li>
+                            <li>Real-time video processing with Python and OpenCV</li>
+                            <li>Automated daily safety metrics and trend analysis reports</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>TensorFlow</span>
+                            <span>OpenCV</span>
+                            <span>MySQL</span>
+                            <span>Power BI</span>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <span class="metric-value">92%</span>
+                                <span class="metric-label">Detection Accuracy</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3: E-Commerce Analytics -->
+                <article class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
+                            </svg>
+                        </div>
+                        <div class="project-overlay">
+                            <span class="project-category">Data Science & Analytics</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">E-Commerce Analytics Platform</h3>
+                        <p class="project-subtitle">The Coorg Merchandise - Sales & Customer Analytics</p>
+                        <p class="project-description">
+                            Comprehensive analytics solution tracking customer behavior, sales trends,
+                            and inventory with predictive demand forecasting capabilities.
+                        </p>
+                        <ul class="project-highlights">
+                            <li>Predictive demand forecasting with <strong>85% accuracy</strong></li>
+                            <li>ETL pipelines processing multi-source transactional data</li>
+                            <li>PayPal API integration for transaction-level analytics</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>SQL</span>
+                            <span>Tableau</span>
+                            <span>AWS</span>
+                            <span>Time Series</span>
+                            <span>PayPal API</span>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <span class="metric-value">85%</span>
+                                <span class="metric-label">Forecast Accuracy</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Expertise</span>
+                <h2 class="section-title">Technical Skills</h2>
+            </div>
+            <div class="skills-container">
+                <div class="skills-category" data-aos="fade-up">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="16 18 22 12 16 6"/>
+                                <polyline points="8 6 2 12 8 18"/>
+                            </svg>
+                        </div>
+                        <h3>Programming</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar"><div class="skill-progress" data-progress="95"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">SQL</span>
+                            <div class="skill-bar"><div class="skill-progress" data-progress="90"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Bash</span>
+                            <div class="skill-bar"><div class="skill-progress" data-progress="75"></div></div>
+                        </div>
+                    </div>
+                    <div class="skill-tags">
+                        <span>Pandas</span>
+                        <span>NumPy</span>
+                        <span>Scikit-learn</span>
+                        <span>Matplotlib</span>
+                        <span>Seaborn</span>
+                    </div>
+                </div>
+
+                <div class="skills-category" data-aos="fade-up" data-aos-delay="100">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3>Machine Learning</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">TensorFlow</span>
+                            <div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">PyTorch</span>
+                            <div class="skill-bar"><div class="skill-progress" data-progress="80"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Scikit-learn</span>
+                            <div class="skill-bar"><div class="skill-progress" data-progress="90"></div></div>
+                        </div>
+                    </div>
+                    <div class="skill-tags">
+                        <span>Regression</span>
+                        <span>Classification</span>
+                        <span>Clustering</span>
+                        <span>Deep Learning</span>
+                        <span>Model Evaluation</span>
+                    </div>
+                </div>
+
+                <div class="skills-category" data-aos="fade-up" data-aos-delay="200">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 21H4.6A2.6 2.6 0 012 18.4V3"/>
+                                <path d="M7 14l4-4 4 4 6-6"/>
+                            </svg>
+                        </div>
+                        <h3>Data Science</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">EDA & Analysis</span>
+                            <div class="skill-bar"><div class="skill-progress" data-progress="92"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Feature Engineering</span>
+                            <div class="skill-bar"><div class="skill-progress" data-progress="88"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Statistical Analysis</span>
+                            <div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div>
+                        </div>
+                    </div>
+                    <div class="skill-tags">
+                        <span>Data Cleaning</span>
+                        <span>Pattern Recognition</span>
+                        <span>Time Series</span>
+                        <span>Data Validation</span>
+                    </div>
+                </div>
+
+                <div class="skills-category" data-aos="fade-up" data-aos-delay="300">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                            </svg>
+                        </div>
+                        <h3>Tools & Platforms</h3>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="tool-item"><span class="tool-name">MySQL</span></div>
+                        <div class="tool-item"><span class="tool-name">PostgreSQL</span></div>
+                        <div class="tool-item"><span class="tool-name">AWS</span></div>
+                        <div class="tool-item"><span class="tool-name">Azure</span></div>
+                        <div class="tool-item"><span class="tool-name">Git</span></div>
+                        <div class="tool-item"><span class="tool-name">JIRA</span></div>
+                        <div class="tool-item"><span class="tool-name">Tableau</span></div>
+                        <div class="tool-item"><span class="tool-name">Power BI</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Interests Section -->
+    <section id="research" class="section research">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Academic Aspirations</span>
+                <h2 class="section-title">Research Interests</h2>
+                <p class="section-subtitle">
+                    Areas I'm passionate about exploring through advanced academic study
+                </p>
+            </div>
+            <div class="research-grid">
+                <div class="research-card" data-aos="fade-up">
+                    <div class="research-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="3"/>
+                            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+                        </svg>
+                    </div>
+                    <h3>Explainable AI (XAI)</h3>
+                    <p>
+                        Interested in developing interpretable machine learning models that provide
+                        transparent decision-making processes, crucial for high-stakes applications
+                        in healthcare and finance.
+                    </p>
+                </div>
+                <div class="research-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="research-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h3>Computer Vision for Social Good</h3>
+                    <p>
+                        Building on my experience with wildlife conflict prediction and safety monitoring,
+                        I aim to explore how CV can address environmental and humanitarian challenges.
+                    </p>
+                </div>
+                <div class="research-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="research-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Time Series & Predictive Analytics</h3>
+                    <p>
+                        Fascinated by temporal data patterns and forecasting methodologies. Eager to
+                        explore advanced techniques like transformers for time series and probabilistic
+                        forecasting.
+                    </p>
+                </div>
+                <div class="research-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="research-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/>
+                            <line x1="4" y1="22" x2="4" y2="15"/>
+                        </svg>
+                    </div>
+                    <h3>ML Systems & MLOps</h3>
+                    <p>
+                        Drawn to the engineering challenges of deploying ML at scale. Interested in
+                        research on efficient model serving, continuous learning, and robust ML pipelines.
+                    </p>
+                </div>
+            </div>
+            <div class="research-statement" data-aos="fade-up">
+                <blockquote>
+                    "I am motivated to strengthen my expertise through advanced academic study,
+                    with the goal of contributing to research that bridges theoretical innovation
+                    with practical, impactful applications."
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Academic Background</span>
+                <h2 class="section-title">Education</h2>
+            </div>
+            <div class="education-grid">
+                <div class="education-card main" data-aos="fade-up">
+                    <div class="education-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                        </svg>
+                    </div>
+                    <div class="education-content">
+                        <span class="education-degree">Bachelor of Engineering</span>
+                        <h3 class="education-field">Computer Science</h3>
+                        <p class="education-institution">Malnad College of Engineering</p>
+                        <p class="education-location">Karnataka, India</p>
+                        <div class="education-meta">
+                            <span class="education-year">2020 - 2024</span>
+                            <span class="education-grade">CGPA: 7.0 / 10</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="education-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="education-content">
+                        <span class="education-degree">Pre-University Course</span>
+                        <h3 class="education-field">PCMB</h3>
+                        <p class="education-institution">Masters PU College, Karnataka</p>
+                        <div class="education-meta">
+                            <span class="education-year">2018 - 2020</span>
+                            <span class="education-grade">85.7%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="education-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="education-content">
+                        <span class="education-degree">SSLC</span>
+                        <h3 class="education-field">10th Grade</h3>
+                        <p class="education-institution">Vijaya School, Karnataka</p>
+                        <div class="education-meta">
+                            <span class="education-year">2017 - 2018</span>
+                            <span class="education-grade">88.6%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="certifications" data-aos="fade-up">
+                <h3 class="cert-title">Certifications & Training</h3>
+                <div class="cert-list">
+                    <div class="cert-item">
+                        <span class="cert-year">2023</span>
+                        <span class="cert-name">Cloud Computing</span>
+                        <span class="cert-issuer">Malnad College of Engineering</span>
+                    </div>
+                    <div class="cert-item">
+                        <span class="cert-year">2022</span>
+                        <span class="cert-name">Ethical Hacking</span>
+                        <span class="cert-issuer">Malnad College of Engineering</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Get in Touch</span>
+                <h2 class="section-title">Let's Connect</h2>
+                <p class="section-subtitle">
+                    I'm always open to discussing new opportunities, research collaborations,
+                    or graduate program opportunities.
+                </p>
+            </div>
+            <div class="contact-content" data-aos="fade-up">
+                <div class="contact-info">
+                    <a href="mailto:advikajermely@gmail.com" class="contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">Email</span>
+                            <span class="contact-value">advikajermely@gmail.com</span>
+                        </div>
+                    </a>
+                    <a href="tel:+917676998955" class="contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">Phone</span>
+                            <span class="contact-value">+91 7676998955</span>
+                        </div>
+                    </a>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">Location</span>
+                            <span class="contact-value">Indiranagar, Bengaluru, India</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://linkedin.com/in/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                    <a href="https://github.com/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    Designed & Built by <span class="highlight">Advika JM</span>
+                </p>
+                <p class="footer-copyright">
+                    2024 All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
